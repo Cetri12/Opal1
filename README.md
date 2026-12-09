@@ -5,7 +5,7 @@ ESPython is very sandbox. Opal1 is not so, the lib system you may know of from E
 Note: Opal1 is a module or a folder, not an app, PWA, or windows executable
 
 ESPython v1.07.05 Release Link: https://github.com/Cetri12/ESPython/releases/tag/ESPython_1.07.05
-Opal1 Module Link: https://github.com/Cetri12/Opal1/releases/tag/opal-v1.1.3-module
+Opal1 Module Link: https://github.com/Cetri12/Opal1/releases/tag/opal1-v1.1.3-module
 
 Open Tutorial.txt, or read this:
 Opal1 is AOT transpired to python, meaning there is no slowdown during processed file execution
